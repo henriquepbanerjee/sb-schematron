@@ -3,7 +3,7 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
   <modelVersion>4.0.0</modelVersion>
 
-  <groupId>com.example</groupId>
+  <groupId>com.mindgentrix</groupId>
   <artifactId>sb-schematron</artifactId>
   <version>0.1.0-SNAPSHOT</version>
   <name>sb-schematron</name>
@@ -17,14 +17,14 @@
 
   <dependencies>
     <dependency>
-      <groupId>net.sf.saxon</groupId>
-      <artifactId>Saxon-HE</artifactId>
-      <version>12.4</version>
+      <groupId>com.helger</groupId>
+      <artifactId>ph-schematron</artifactId>
+      <version>6.2.1</version>
     </dependency>
     <dependency>
-      <groupId>com.schxslt</groupId>
-      <artifactId>schxslt</artifactId>
-      <version>1.9.5</version>
+      <groupId>org.glassfish.jaxb</groupId>
+      <artifactId>jaxb-runtime</artifactId>
+      <version>4.0.5</version>
     </dependency>
     <dependency>
       <groupId>org.junit.jupiter</groupId>
